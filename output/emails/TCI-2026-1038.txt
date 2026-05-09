@@ -1,0 +1,18 @@
+Invoice  : TCI-2026-1038
+Status   : sent_dry_run
+Subject  : Payment Reminder for Invoice TCI-2026-1038 - ₹145,000
+------------------------------------------------------------------------
+
+Dear Priya Menon,
+
+We hope this email finds you well. We are writing to kindly remind you about the overdue payment for Invoice Number TCI-2026-1038 in the amount of ₹145,000.
+
+It appears that there might have been an oversight, and we understand that these things happen. We are here to help and assist you in settling this matter at your earliest convenience.
+
+Please find the payment link below for your reference:
+https://pay.tci.in/invoice/TCI-2026-1038
+
+We appreciate your prompt attention to this matter. Thank you in advance for settling the outstanding amount, and we look forward to continuing our business relationship.
+
+Best Regards,
+TCI Finance Team | Travel Corporation India

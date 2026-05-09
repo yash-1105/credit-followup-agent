@@ -1,0 +1,20 @@
+Invoice  : TCI-2026-0998
+Status   : sent_dry_run
+Subject  : Urgent: Final Notice - Invoice TCI-2026-0998 - Overdue Payment
+------------------------------------------------------------------------
+
+Dear Deepa Pillai,
+
+We are writing to you regarding the overdue invoice TCI-2026-0998 with an amount of ₹128,000. The due date for payment was 11 April 2026, and it is now 28 days past due.
+
+We regret to inform you that we have not received the payment or any confirmation regarding the same. We kindly request you to settle this invoice at your earliest convenience.
+
+Please find the link below for your immediate action:
+https://pay.tci.in/invoice/TCI-2026-0998
+
+We would like to emphasize that if we do not receive payment or a confirmation regarding the same within 24 hours, we will be forced to initiate legal proceedings and refer the account to our legal team for further action.
+
+We hope this matter can be resolved amicably. We appreciate your prompt attention to this matter.
+
+Best Regards,
+TCI Finance Team | Travel Corporation India

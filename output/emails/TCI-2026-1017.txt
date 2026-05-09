@@ -1,0 +1,18 @@
+Invoice  : TCI-2026-1017
+Status   : sent_dry_run
+Subject  : Third Follow-Up: Unpaid Invoice TCI-2026-1017 - Urgent Action Required
+------------------------------------------------------------------------
+
+Dear Mr. Suresh Iyer,
+
+This is the third follow-up regarding your company's outstanding payment for invoice number TCI-2026-1017 in the amount of ₹312,000. The original due date was 23rd April 2026 and, unfortunately, this invoice remains unpaid after 16 days.
+
+We appreciate your business with Travel Corporation India (TCI) but we must emphasize that continued non-payment may negatively impact your credit terms with us. We kindly request you to settle this matter promptly to avoid any potential inconvenience.
+
+Please find the payment link for your convenience below:
+https://pay.tci.in/invoice/TCI-2026-1017
+
+We expect a response or confirmation of payment within 48 hours.
+
+Best Regards,
+TCI Finance Team | Travel Corporation India

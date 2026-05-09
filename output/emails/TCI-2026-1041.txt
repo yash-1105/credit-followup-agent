@@ -1,0 +1,18 @@
+Invoice  : TCI-2026-1041
+Status   : sent_dry_run
+Subject  : Reminder: Outstanding Invoice - TCI-2026-1041
+------------------------------------------------------------------------
+
+Dear Mr. Ramesh Nair,
+
+We hope this message finds you well. We are writing to kindly remind you of an outstanding payment for our invoice TCI-2026-1041, amounting to ₹87,500.
+
+It appears that we may have missed each other's communications regarding this matter. We understand that oversights happen and we are here to assist you in settling the payment at your earliest convenience.
+
+To make the payment, please follow the link below:
+https://pay.tci.in/invoice/TCI-2026-1041
+
+We appreciate your prompt attention to this matter and look forward to continuing our business relationship. Should you have any questions or concerns, please do not hesitate to reach out.
+
+Warm Regards,
+TCI Finance Team | Travel Corporation India

@@ -1,0 +1,8 @@
+ollama
+pandas
+openpyxl
+python-dotenv
+jinja2
+pydantic
+rich
+pytest

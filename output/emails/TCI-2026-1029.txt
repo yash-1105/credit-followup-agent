@@ -1,0 +1,20 @@
+Invoice  : TCI-2026-1029
+Status   : sent_dry_run
+Subject  : Reminder: Overdue Invoice TCI-2026-1029 - ₹230,000
+------------------------------------------------------------------------
+
+Dear Mr. Vikram Desai,
+
+We are writing to remind you of the overdue payment for Invoice No. TCI-2026-1029 in the amount of ₹230,000. The invoice was originally due on 30th April 2026 and it is now 9 days overdue.
+
+We kindly request you to settle this payment at your earliest convenience. We understand that delays can occur, and we appreciate your prompt attention to this matter.
+
+Please find the payment link below for your convenience:
+[Payment Link] https://pay.tci.in/invoice/TCI-2026-1029
+
+We would be grateful if you could confirm a specific payment date by return email at your earliest convenience.
+
+Thank you for your cooperation.
+
+Regards,
+TCI Finance Team | Travel Corporation India

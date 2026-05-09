@@ -1,0 +1,20 @@
+Invoice  : TCI-2026-1011
+Status   : sent_dry_run
+Subject  : Third Follow-up: Overdue Invoice - TCI-2026-1011 (₹95,000)
+------------------------------------------------------------------------
+
+Dear Neha Kapoor,
+
+We are writing to you regarding our outstanding invoice TCI-2026-1011 for the amount of ₹95,000.
+
+This is now our third follow-up, and we regret to inform you that this delay in payment has become unacceptable. Continued non-payment may negatively impact Yatra Corporate Services' credit terms with Travel Corporation India (TCI).
+
+We kindly request a response or payment confirmation within the next 48 hours.
+
+For your convenience, please find the payment link below:
+https://pay.tci.in/invoice/TCI-2026-1011
+
+We appreciate your immediate attention to this matter.
+
+Regards,
+TCI Finance Team | Travel Corporation India

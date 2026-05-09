@@ -1,0 +1,18 @@
+Invoice  : TCI-2026-1022
+Status   : sent_dry_run
+Subject  : Follow-up on Invoice TCI-2026-1022 - Amount ₹178,500
+------------------------------------------------------------------------
+
+Dear Anjali Sharma,
+
+We are writing to kindly follow up on the overdue payment for our invoice TCI-2026-1022 in the amount of ₹178,500. Previously, we had sent a reminder regarding this matter, and we appreciate your attention to this matter.
+
+We understand that delays can occur in payment processing, and we would like to request you to confirm a specific payment date by return email at the earliest. Your prompt action will be greatly appreciated.
+
+For your convenience, please find the payment link below:
+https://pay.tci.in/invoice/TCI-2026-1022
+
+We look forward to receiving your confirmation soon.
+
+Regards,
+TCI Finance Team | Travel Corporation India

@@ -1,0 +1,20 @@
+Invoice  : TCI-2026-1005
+Status   : sent_dry_run
+Subject  : Final Notice: Urgent Payment Required for Invoice TCI-2026-1005 - ₹467,000
+------------------------------------------------------------------------
+
+Dear Mr. Arjun Malhotra,
+
+This is a final notice regarding the overdue payment for our invoice TCI-2026-1005 in the amount of ₹467,000.
+
+We regret to inform you that your account has been more than 24 days past due, and we have yet to receive any communication or confirmation regarding the payment status.
+
+Please settle this invoice promptly to avoid further action. If we do not receive your payment or a confirmed plan for payment within the next 24 hours, we will be forced to initiate legal proceedings and refer the account to our legal team.
+
+We strongly urge you to prioritize this matter and make immediate arrangements for payment. You can settle the invoice through the following link:
+https://pay.tci.in/invoice/TCI-2026-1005
+
+If you have any questions or concerns, please do not hesitate to contact us.
+
+Regards,
+TCI Finance Team | Travel Corporation India

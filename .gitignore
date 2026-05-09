@@ -1,0 +1,21 @@
+# Environment — never commit secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Audit log — regenerated on each run; may contain PII
+output/audit_log.json
+
+# macOS metadata
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
+
+# Packaging artifacts
+*.egg-info/
+dist/
+build/
